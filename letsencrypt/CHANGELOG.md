@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.4.5
+
+- Fix custom ACME server for DNS challenge (fixes #1769)
+
 ## 5.4.4
 
 - Update certbot to 3.3.0
